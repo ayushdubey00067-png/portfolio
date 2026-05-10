@@ -498,11 +498,14 @@ h2 {
 
 .cert-list li, .activity-list li {
     margin-bottom: 1rem;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.cert-list li {
     display: flex;
     align-items: flex-start;
     gap: 0.5rem;
-    color: var(--text-muted);
-    font-size: 0.95rem;
 }
 
 .cert-list li i {
